@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),Precision (weighted),Recall (weighted),F1 (weighted),Train time (s)
+Naive Bayes,0.6204,0.63,0.5695,0.584,0.6245,0.6204,0.6119,0.0207
+Logistic Regression,0.6473,0.634,0.6537,0.6414,0.6526,0.6473,0.6481,3.9386
+Linear SVM,0.6549,0.6437,0.6487,0.646,0.6561,0.6549,0.6553,1.7106
+Random Forest,0.6353,0.642,0.5878,0.603,0.6427,0.6353,0.6285,346.9966
