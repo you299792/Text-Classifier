@@ -1,8 +1,5 @@
 # Tweet Sentiment Classification System
 
-**IT414 – IT Elective 3 · Final Project: Text Classification and Machine Learning System Integration**
-Section: 4R10 · Student: Yecyec
-
 A text-classification system that predicts whether a tweet is **negative**, **neutral** or **positive**. Raw text is cleaned and normalized, converted to TF-IDF features, classified by a trained Linear SVM, and served through a Flask API with a web interface.
 
 ## Dataset
