@@ -7,7 +7,7 @@ A text-classification system that predicts whether a tweet is **negative**, **ne
 | | |
 |---|---|
 | Name | TweetEval – Sentiment |
-| Source | Hugging Face: `cardiffnlp/tweet_eval` (config `sentiment`) – https://huggingface.co/datasets/cardiffnlp/tweet_eval |
+| Source | https://github.com/cardiffnlp/tweeteval?fbclid=IwY2xjawWGkV9leHRuA2FlbQIxMABwZG9mBWJyaWQRMW1FZDhHZUxVcGNoYlFENm9zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfKGr2ohpdlIqPO7QW77kD7mrsN-yn9OTfMcPkGH8jraTAJWfSTpheHnWOJG8_aem_YGqeiU1sgVY33iHPtOxxDg |
 | Paper | Barbieri et al. (2020). *TweetEval: Unified Benchmark and Comparative Evaluation for Tweet Classification.* Findings of EMNLP 2020 |
 | Records | 59,899 (59,859 after cleaning) |
 | Input / target | `text` / `label_id` (0 = negative, 1 = neutral, 2 = positive) |
