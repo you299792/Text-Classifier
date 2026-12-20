@@ -1,0 +1,44 @@
+Written for: you, reading it aloud while recording. It has about 230 words. At a calm pace that fits in about 2 minutes, with room for typing during the demo. Replace `[Name]` with yours.
+
+## 0:00–0:15 · Introduction and dataset
+**Screen:** title slide, or the dataset CSV, then the class-distribution chart in the notebook.
+
+> "Hi, I'm **[Name]** from section 4R10. My dataset is TweetEval Sentiment from Hugging Face: 59,899 tweets labeled negative, neutral, or positive. The data is imbalanced, with neutral the largest class at 46 percent."
+
+## 0:15–0:35 · Preparation, normalization, features
+**Screen:** the notebook's before/after preprocessing table, then the TF-IDF cell.
+
+> "I removed duplicates and conflicting labels, leaving 59,859 tweets. Normalization removes mentions and links, lowercases, expands contractions, tokenizes, drops stopwords but keeps negations like 'not', and lemmatizes. Features are TF-IDF unigrams and bigrams, fitted on training data only."
+
+## 0:35–1:00 · Models and evaluation
+**Screen:** the comparison table (Table 9.2), then the confusion matrices figure.
+
+> "I trained four models on the same 80/20 split: Naive Bayes, Logistic Regression, Linear SVM, and Random Forest. I evaluated them with accuracy, macro and weighted precision, recall, and F1, plus confusion matrices. Naive Bayes and Random Forest missed many negative tweets, so accuracy alone was misleading."
+
+## 1:00–1:15 · Best model
+**Screen:** Table 10.1 (Linear SVM vs. Logistic Regression).
+
+> "The Linear SVM won: 65.5 percent accuracy and 64.6 macro F1, the best on every metric. It's balanced across classes and trains in under two seconds."
+
+## 1:15–1:55 · Live demo
+**Screen:** the app at http://127.0.0.1:5000 with empty history. Type each input yourself, click Classify, and read the result aloud as it appears.
+
+> "Now the live demo. I'll type: **'The movie is not good.'** The model says negative.
+> Next: **'I love this so much, best day ever!'** Positive.
+> And: **'The meeting starts at 3pm tomorrow.'** Neutral.
+> Every result is saved in the history panel, and clicking one restores it. If I submit empty text, the API returns a validation error instead of a prediction."
+
+Do the clicks in that order: three classifications, one history click, then an empty submit.
+
+## 1:55–2:00 · Conclusion
+**Screen:** the app, or back to the title slide.
+
+> "Text goes in, the trained SVM predicts, through a Flask API. Thank you."
+
+## Tips
+- **Time it.** Read it aloud once with a stopwatch. If you run over, cut the sentence about Naive Bayes and Random Forest first.
+- **Pre-open every screen** so you only switch tabs, never search for things.
+- **Say numbers slowly,** especially 59,899, 65.5 and 64.6.
+- **Don't change inputs.** These three are tested, but I'd still do a dry run to confirm the results match on your machine before the real take.
+
+Once the video is uploaded to Google Drive, send me the link and your first name and I'll update the PDF.
